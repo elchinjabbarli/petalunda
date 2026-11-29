@@ -1,0 +1,25 @@
+{
+  "name": "petalunda",
+  "version": "1.0.0",
+  "description": "Petalunda — ripple bloom puzzles",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test-core.ts",
+    "levels": "node scripts/generate-levels.ts",
+    "icons": "node scripts/make-icons.mjs",
+    "version": "node scripts/sync-version.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.6",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
